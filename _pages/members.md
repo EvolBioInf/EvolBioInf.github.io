@@ -69,6 +69,17 @@ the Neighbors package.
 I am currently pursuing my Master's degree at the University of
 Bologna. My thesis project focuses on comparing bioinformatics tools
 for the identification of informative genetic regions.
+<br>
+
+![](/images/person.jpg){: width="150", style="float: left" } |  **Marie Sophie Raffel** <br>Master Student<br><br>raffel@evolbio.mpg.de 
+
+<br>
+
+![](/images/Tina.jpeg){: width="150", style="float: left" } |  **Tina Tschechne** <br>Master Student<br><br>gueler@evolbio.mpg.de 
+
+I am a masters student in the biophysics program at the Universität zu
+Lübeck. In this masters internship I want to find genomic markers for
+diagnosing pathogenic skin fungi.
 
 <br>
 
