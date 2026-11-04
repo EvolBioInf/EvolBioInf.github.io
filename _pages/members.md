@@ -71,13 +71,18 @@ Bologna. My thesis project focuses on comparing bioinformatics tools
 for the identification of informative genetic regions.
 <br>
 
-![](/images/person.jpg){: width="150", style="float: left" } |  **Marie Sophie Raffel** <br>Master Student<br><br>raffel@evolbio.mpg.de 
+![](/images/Marie.jpg){: width="150", style="float: left" } |  **Marie Sophie Raffel** <br>Master Student<br><br>raffel@evolbio.mpg.de 
+
+I am a Master's student in Molecular Life Science at Lübeck
+University. During my Internship, I will mainly work with Alfy and
+Alby to investigate changes in local homology along the genomes of
+microbial pathogens.
 
 <br>
 
 ![](/images/Tina.jpeg){: width="150", style="float: left" } |  **Tina Tschechne** <br>Master Student<br><br>gueler@evolbio.mpg.de 
 
-I am a masters student in the biophysics program at the Universität zu
+I am a Master student in the biophysics program at the Universität zu
 Lübeck. In this masters internship I want to find genomic markers for
 diagnosing pathogenic skin fungi.
 
@@ -110,5 +115,4 @@ phylogenetic taxonomies.
 | 2014 | Angelika Börsch-Haubold | Postdoc         | [Epigenomics of Wild House Mice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133988)                                                                             |
 | 2013 | Linda Krause            | Master Thesis   | [Quantitative Epigenetic Analysis of Histone Modifications in Wild-caught Mice](https://pure.mpg.de/view/item_1914023_4)                                                                |
 | 2010 | Mirjana Domazet-Lošo    | Doctoral Thesis | [Algorithms for efficient alignment-free sequence comparison](https://pure.mpg.de/view/item_1505125_1)                                                                                  |
-
 
