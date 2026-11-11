@@ -22,7 +22,10 @@ command line, and then the programming one in March.
 
 + [Go Programming, Biologists!]({% link _pages/gob.md %})
 
-**Dates for 2027 to be decided**
+**Next workshop dates:**
+
+- Bioinformatics for Evolutionary Biologists: **8th-12th February, 2027**
+- Go Programming, Biologists!: **8th-12th March, 2027**
 
 ## Blockpraktikum and Internships
 
